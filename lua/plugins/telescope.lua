@@ -98,6 +98,7 @@ return {
     },
     opts = {
       defaults = {
+        path_display = { "filename_first" },
         file_ignore_patterns = {
           "node_modules",
           ".git/",
